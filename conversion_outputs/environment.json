@@ -1,0 +1,14 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.8.0",
+  "scipy": "1.17.0",
+  "matplotlib": "3.10.8",
+  "seed": 42,
+  "train_rows": 6400,
+  "test_rows": 1600,
+  "cv_folds": 3,
+  "positive_class": "non-conversion",
+  "selected_model": "Random forest | none"
+}
